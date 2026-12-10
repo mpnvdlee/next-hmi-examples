@@ -122,6 +122,108 @@
                   "widthMode": "hug",
                   "heightMode": "hug"
                 }
+              },
+              {
+                "id": "mn-en",
+                "type": "ButtonContainer",
+                "name": "English",
+                "properties": {
+                  "showWhenEmpty": true,
+                  "background": "transparent",
+                  "border": "1.6px solid var(--hmi-surface-raised)",
+                  "actions": {
+                    "onPress": [
+                      {
+                        "type": "setLanguage",
+                        "language": "en-EN"
+                      }
+                    ]
+                  }
+                },
+                "layout": {
+                  "direction": "row",
+                  "gap": "0px",
+                  "wrap": false,
+                  "align": "center",
+                  "justify": "center",
+                  "radius": "22px",
+                  "paddingTop": "0px",
+                  "paddingRight": "16px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "16px",
+                  "widthMode": "hug",
+                  "heightMode": "fixed",
+                  "height": "44px"
+                },
+                "children": [
+                  {
+                    "id": "mn-en-l",
+                    "type": "Label",
+                    "name": "mn-en-l",
+                    "properties": {
+                      "typography": "body",
+                      "text": "ENGLISH",
+                      "wrap": "truncate",
+                      "size": "14px",
+                      "weight": 600
+                    },
+                    "layout": {
+                      "widthMode": "hug",
+                      "heightMode": "hug"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "mn-nl",
+                "type": "ButtonContainer",
+                "name": "Nederlands",
+                "properties": {
+                  "showWhenEmpty": true,
+                  "background": "transparent",
+                  "border": "1.6px solid var(--hmi-surface-raised)",
+                  "actions": {
+                    "onPress": [
+                      {
+                        "type": "setLanguage",
+                        "language": "nl-NL"
+                      }
+                    ]
+                  }
+                },
+                "layout": {
+                  "direction": "row",
+                  "gap": "0px",
+                  "wrap": false,
+                  "align": "center",
+                  "justify": "center",
+                  "radius": "22px",
+                  "paddingTop": "0px",
+                  "paddingRight": "16px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "16px",
+                  "widthMode": "hug",
+                  "heightMode": "fixed",
+                  "height": "44px"
+                },
+                "children": [
+                  {
+                    "id": "mn-nl-l",
+                    "type": "Label",
+                    "name": "mn-nl-l",
+                    "properties": {
+                      "typography": "body",
+                      "text": "NEDERLANDS",
+                      "wrap": "truncate",
+                      "size": "14px",
+                      "weight": 600
+                    },
+                    "layout": {
+                      "widthMode": "hug",
+                      "heightMode": "hug"
+                    }
+                  }
+                ]
               }
             ]
           },
