@@ -303,11 +303,18 @@
                       "typography": "caption",
                       "text": {
                         "$loc": {
-                          "key": "of {Thousands(1)} planned",
+                          "key": "of {1} planned",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Product/Planned"
+                              "$stringExpr": {
+                                "template": "{Thousands(1)}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Product/Planned"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -400,11 +407,18 @@
                       "typography": "body",
                       "text": {
                         "$loc": {
-                          "key": "{Thousands(Round2(1))} % of total",
+                          "key": "{1} % of total",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Stats/AccPct"
+                              "$stringExpr": {
+                                "template": "{Thousands(Round2(1))}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Stats/AccPct"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -499,11 +513,18 @@
                       "typography": "body",
                       "text": {
                         "$loc": {
-                          "key": "{Thousands(Round2(1))} % reject rate",
+                          "key": "{1} % reject rate",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Stats/RejPct"
+                              "$stringExpr": {
+                                "template": "{Thousands(Round2(1))}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Stats/RejPct"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -671,11 +692,18 @@
                       "typography": "caption",
                       "text": {
                         "$loc": {
-                          "key": "{Signed(Round1(1))} g vs target",
+                          "key": "{1} g vs target",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Stats/MeanDev"
+                              "$stringExpr": {
+                                "template": "{Signed(Round1(1))}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Stats/MeanDev"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -768,16 +796,30 @@
                       "typography": "caption",
                       "text": {
                         "$loc": {
-                          "key": "Min {Thousands(1)} · Max {Thousands(2)}",
+                          "key": "Min {1} · Max {2}",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Stats/Min"
+                              "$stringExpr": {
+                                "template": "{Thousands(1)}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Stats/Min"
+                                    }
+                                  }
+                                }
                               }
                             },
                             "2": {
-                              "$var": {
-                                "path": "CW:Stats/Max"
+                              "$stringExpr": {
+                                "template": "{Thousands(1)}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Stats/Max"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -843,11 +885,18 @@
                       "typography": "body",
                       "text": {
                         "$loc": {
-                          "key": "{Thousands(Round1(1))} cases/min",
+                          "key": "{1} cases/min",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Stats/Throughput"
+                              "$stringExpr": {
+                                "template": "{Thousands(Round1(1))}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Stats/Throughput"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
