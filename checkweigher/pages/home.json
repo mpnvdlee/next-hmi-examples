@@ -312,11 +312,18 @@
                                 },
                                 "true": {
                                   "$loc": {
-                                    "key": "Case #{Thousands(1)} · {2}",
+                                    "key": "Case #{1} · {2}",
                                     "wildcards": {
                                       "1": {
-                                        "$var": {
-                                          "path": "CW:Last/N"
+                                        "$stringExpr": {
+                                          "template": "{Thousands(1)}",
+                                          "wildcards": {
+                                            "1": {
+                                              "$var": {
+                                                "path": "CW:Last/N"
+                                              }
+                                            }
+                                          }
                                         }
                                       },
                                       "2": {

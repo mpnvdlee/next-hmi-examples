@@ -478,11 +478,18 @@
                   },
                   "detail": {
                     "$loc": {
-                      "key": "{Thousands(1)} cases",
+                      "key": "{1} cases",
                       "wildcards": {
                         "1": {
-                          "$var": {
-                            "path": "CW:Stats/Total"
+                          "$stringExpr": {
+                            "template": "{Thousands(1)}",
+                            "wildcards": {
+                              "1": {
+                                "$var": {
+                                  "path": "CW:Stats/Total"
+                                }
+                              }
+                            }
                           }
                         }
                       }
