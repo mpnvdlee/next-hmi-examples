@@ -9,45 +9,54 @@
   "componentProperties": {
     "label": {
       "type": "string",
-      "label": "Label"
+      "label": "Label",
+      "mode": "value"
     },
     "hint": {
       "type": "string",
-      "label": "Hint"
+      "label": "Hint",
+      "mode": "value"
     },
     "value": {
       "type": "float",
       "label": "Value",
-      "write": true
+      "write": true,
+      "mode": "binding"
     },
     "unit": {
       "type": "string",
-      "label": "Unit"
+      "label": "Unit",
+      "mode": "value"
     },
     "decimals": {
       "type": "integer",
       "label": "Decimals",
-      "defaultValue": 0
+      "defaultValue": 0,
+      "mode": "value"
     },
     "min": {
       "type": "float",
       "label": "Minimum",
-      "description": "May be bound, for a limit that depends on another setting."
+      "description": "May be bound, for a limit that depends on another setting.",
+      "mode": "value"
     },
     "max": {
       "type": "float",
       "label": "Maximum",
-      "description": "May be bound, for a limit that depends on another setting."
+      "description": "May be bound, for a limit that depends on another setting.",
+      "mode": "value"
     },
     "rangeMessage": {
       "type": "string",
       "label": "Out-of-range message",
-      "description": "Says why an entry is refused, such as a limit that depends on another setting."
+      "description": "Says why an entry is refused, such as a limit that depends on another setting.",
+      "mode": "value"
     },
     "valueColor": {
       "type": "color",
       "label": "Value colour",
-      "description": "Bind it to mark a value that differs from the saved recipe."
+      "description": "Bind it to mark a value that differs from the saved recipe.",
+      "mode": "value"
     }
   },
   "children": [

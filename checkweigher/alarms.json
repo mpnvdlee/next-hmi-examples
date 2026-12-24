@@ -36,7 +36,6 @@
             "max": null,
             "on_true": true
           },
-          "ack_groups": [],
           "values": [
             {
               "$var": {
@@ -76,7 +75,6 @@
             "max": null,
             "on_true": true
           },
-          "ack_groups": [],
           "values": [
             {
               "$var": {
@@ -116,7 +114,6 @@
             "max": null,
             "on_true": true
           },
-          "ack_groups": [],
           "values": [
             {
               "$var": {
@@ -153,7 +150,6 @@
             "max": null,
             "on_true": true
           },
-          "ack_groups": [],
           "values": [
             {
               "$var": {

@@ -9,19 +9,23 @@
   "componentProperties": {
     "calSub": {
       "type": "string",
-      "label": "Calibration status line"
+      "label": "Calibration status line",
+      "mode": "value"
     },
     "rejectSub": {
       "type": "string",
-      "label": "Reject Unit status line"
+      "label": "Reject Unit status line",
+      "mode": "value"
     },
     "calSubColor": {
       "type": "color",
-      "label": "Calibration status colour"
+      "label": "Calibration status colour",
+      "mode": "value"
     },
     "rejectSubColor": {
       "type": "color",
-      "label": "Reject Unit status colour"
+      "label": "Reject Unit status colour",
+      "mode": "value"
     }
   },
   "children": [

@@ -11,7 +11,8 @@
       "format": "page",
       "label": "Page after login",
       "description": "Where an ADMIN login goes next; empty stays put.",
-      "defaultValue": ""
+      "defaultValue": "",
+      "mode": "value"
     }
   },
   "sections": {

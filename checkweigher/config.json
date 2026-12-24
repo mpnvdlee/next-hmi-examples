@@ -2267,7 +2267,7 @@
     "id": "Checkweigher",
     "name": "Checkweigher",
     "createdAt": "2026-10-25T17:33:32Z",
-    "formatVersion": 11,
-    "minAppVersion": "1.1.0"
+    "formatVersion": 12,
+    "minAppVersion": "1.2.0"
   }
 }

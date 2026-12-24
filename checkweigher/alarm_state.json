@@ -16,7 +16,6 @@
       "group_title": "Checkweigher",
       "auto_popup": false,
       "ack_required": true,
-      "ack_groups": [],
       "value_refs": [
         {
           "$var": {
@@ -51,7 +50,6 @@
       "group_title": "Checkweigher",
       "auto_popup": false,
       "ack_required": true,
-      "ack_groups": [],
       "value_refs": [
         {
           "$var": {

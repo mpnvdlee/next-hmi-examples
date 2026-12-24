@@ -9,11 +9,13 @@
   "componentProperties": {
     "title": {
       "type": "string",
-      "label": "Title"
+      "label": "Title",
+      "mode": "value"
     },
     "subtitle": {
       "type": "string",
-      "label": "Note"
+      "label": "Note",
+      "mode": "value"
     }
   },
   "children": [
