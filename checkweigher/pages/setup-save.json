@@ -821,13 +821,20 @@
                       },
                       "saved": {
                         "$loc": {
-                          "key": "{Round(1)} cases",
+                          "key": "{1} cases",
                           "wildcards": {
                             "1": {
-                              "$recipe": {
-                                "type": "machine",
-                                "field": "parameterValue",
-                                "parameter": "binCap"
+                              "$stringExpr": {
+                                "template": "{Round(1)}",
+                                "wildcards": {
+                                  "1": {
+                                    "$recipe": {
+                                      "type": "machine",
+                                      "field": "parameterValue",
+                                      "parameter": "binCap"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -835,11 +842,18 @@
                       },
                       "live": {
                         "$loc": {
-                          "key": "{Round(1)} cases",
+                          "key": "{1} cases",
                           "wildcards": {
                             "1": {
-                              "$var": {
-                                "path": "CW:Params/BinCap"
+                              "$stringExpr": {
+                                "template": "{Round(1)}",
+                                "wildcards": {
+                                  "1": {
+                                    "$var": {
+                                      "path": "CW:Params/BinCap"
+                                    }
+                                  }
+                                }
                               }
                             }
                           }

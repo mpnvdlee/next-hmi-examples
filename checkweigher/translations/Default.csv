@@ -34,7 +34,7 @@ Alarm acknowledged · press RESUME;Alarm bevestigd · druk op HERVATTEN
 HALTED · {1};GESTOPT · {1}
 VIEW ALARM ›;BEKIJK ALARM ›
 LAST WEIGHT CASE;LAATST GEWOGEN DOOS
-Case #{Thousands(1)} · {2};Doos #{Thousands(1)} · {2}
+Case #{1} · {2};Doos #{1} · {2}
 No cases yet;Nog geen dozen
 Recipe {1} · {2};Recept {1} · {2}
 TOO LOW;TE LAAG
@@ -90,7 +90,7 @@ Login required;Inloggen vereist
 I/O;I/O
 Diagnostics;Diagnose
 STATISTICS & TRENDS;STATISTIEK & TRENDS
-{Thousands(1)} cases;{Thousands(1)} dozen
+{1} cases;{1} dozen
 ALARMS;ALARMEN
 {1} active;{1} actief
 Menu;Menu
@@ -164,7 +164,6 @@ SAVE & RESET;OPSLAAN & HERSTELLEN
 All parameters saved;Alle parameters opgeslagen
 Not saved yet · changes apply immediately, SAVE stores them permanently;Nog niet opgeslagen · wijzigingen werken direct, OPSLAAN bewaart ze blijvend
 Last saved {1} · changes apply immediately, SAVE stores them permanently;Laatst opgeslagen {1} · wijzigingen werken direct, OPSLAAN bewaart ze blijvend
-{Round(1)} cases;{Round(1)} dozen
 Parameters saved;Parameters opgeslagen
 Save failed: {1};Opslaan mislukt: {1}
 No changes to save;Geen wijzigingen om op te slaan
@@ -176,17 +175,17 @@ RESET TO FACTORY DEFAULTS;FABRIEKSINSTELLINGEN HERSTELLEN
 STATISTICS;STATISTIEK
 TRENDS;TRENDS
 TOTAL CASES;TOTAAL DOZEN
-of {Thousands(1)} planned;van {Thousands(1)} gepland
+of {1} planned;van {1} gepland
 ACCEPTED;GOEDGEKEURD
-{Thousands(Round2(1))} % of total;{Thousands(Round2(1))} % van totaal
+{1} % of total;{1} % van totaal
 REJECTED;AFGEKEURD
-{Thousands(Round2(1))} % reject rate;{Thousands(Round2(1))} % afkeur
+{1} % reject rate;{1} % afkeur
 MEAN WEIGHT;GEMIDDELD GEWICHT
-{Signed(Round1(1))} g vs target;{Signed(Round1(1))} g t.o.v. doel
+{1} g vs target;{1} g t.o.v. doel
 STD DEVIATION;STANDAARDAFWIJKING
-Min {Thousands(1)} · Max {Thousands(2)};Min {Thousands(1)} · Max {Thousands(2)}
+Min {1} · Max {2};Min {1} · Max {2}
 THROUGHPUT;DOORVOER
-{Thousands(Round1(1))} cases/min;{Thousands(Round1(1))} dozen/min
+{1} cases/min;{1} dozen/min
 Last 20 cases;Laatste 20 dozen
 Line not running;Lijn draait niet
 DEVIATION TREND · LAST 20;AFWIJKINGSTREND · LAATSTE 20
