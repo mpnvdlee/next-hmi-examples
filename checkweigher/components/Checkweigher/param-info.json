@@ -9,24 +9,29 @@
   "componentProperties": {
     "label": {
       "type": "string",
-      "label": "Label"
+      "label": "Label",
+      "mode": "value"
     },
     "hint": {
       "type": "string",
-      "label": "Hint"
+      "label": "Hint",
+      "mode": "value"
     },
     "valueText": {
       "type": "string",
-      "label": "Value text"
+      "label": "Value text",
+      "mode": "value"
     },
     "unit": {
       "type": "string",
-      "label": "Unit"
+      "label": "Unit",
+      "mode": "value"
     },
     "locked": {
       "type": "boolean",
       "label": "Show lock",
-      "defaultValue": false
+      "defaultValue": false,
+      "mode": "value"
     }
   },
   "children": [

@@ -9,15 +9,18 @@
   "componentProperties": {
     "label": {
       "type": "string",
-      "label": "Setting"
+      "label": "Setting",
+      "mode": "value"
     },
     "saved": {
       "type": "string",
-      "label": "Saved value, formatted"
+      "label": "Saved value, formatted",
+      "mode": "value"
     },
     "live": {
       "type": "string",
-      "label": "Live value, formatted"
+      "label": "Live value, formatted",
+      "mode": "value"
     }
   },
   "children": [

@@ -35,7 +35,8 @@
       "placeholder": null,
       "min": null,
       "max": null,
-      "step": null
+      "step": null,
+      "mode": "value"
     },
     "detail": {
       "type": "string",
@@ -50,7 +51,8 @@
       "placeholder": null,
       "min": null,
       "max": null,
-      "step": null
+      "step": null,
+      "mode": "value"
     },
     "iconColor": {
       "type": "color",
@@ -65,7 +67,8 @@
       "placeholder": null,
       "min": null,
       "max": null,
-      "step": null
+      "step": null,
+      "mode": "value"
     },
     "actions": {
       "type": "actions",

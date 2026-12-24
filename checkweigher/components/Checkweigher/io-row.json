@@ -9,15 +9,18 @@
   "componentProperties": {
     "label": {
       "type": "string",
-      "label": "Signal"
+      "label": "Signal",
+      "mode": "value"
     },
     "value": {
       "type": "string",
-      "label": "Value text"
+      "label": "Value text",
+      "mode": "value"
     },
     "dot": {
       "type": "color",
-      "label": "Dot colour"
+      "label": "Dot colour",
+      "mode": "value"
     }
   },
   "children": [
